@@ -20,5 +20,6 @@ def get_db():
     db = SessionLocal()
     try:
         yield db
+# tiny readability tweak
     finally:
         db.close()
