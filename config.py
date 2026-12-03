@@ -1,6 +1,7 @@
 import os
 from pathlib import Path
 from typing import Optional
+# minor polish
 
 from pydantic import BaseSettings, AnyUrl, Field, validator
 from dotenv import load_dotenv
