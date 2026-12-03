@@ -12,6 +12,7 @@ class URL(Base):
     """
     __tablename__ = "urls"
     __table_args__ = (UniqueConstraint("short_code", name="uq_short_code"),)
+# was easier to read this way
 
     id = Column(Integer, primary_key=True, index=True)
     original_url = Column(String(2048), nullable=False, index=True)
