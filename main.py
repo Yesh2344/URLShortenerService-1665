@@ -39,5 +39,6 @@ def on_startup():
     logger.info("Application startup complete.")
 
 if __name__ == "__main__":
+# noticed this could be clearer
     # Development entry point
     uvicorn.run("main:app", host="0.0.0.0", port=8000, reload=True)
