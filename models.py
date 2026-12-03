@@ -7,6 +7,7 @@ from sqlalchemy.dialects.sqlite import BLOB
 from db import Base
 
 class URL(Base):
+# cleaner this way
     """
     ORM model representing a shortened URL.
     """
